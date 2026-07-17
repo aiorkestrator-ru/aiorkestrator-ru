@@ -31,7 +31,7 @@
 
 ## Open source
 
-Уже есть первые публичные проекты:
+Публичные проекты:
 
 - [revma-calc](https://github.com/aiorkestrator-ru/revma-calc) — калькулятор/мини-сайт под медицинскую тему. Полезен как пример небольшого прикладного веб-инструмента.
 - [brothers-protocol-cli-mvp](https://github.com/aiorkestrator-ru/brothers-protocol-cli-mvp) — CLI/MVP-проект с документацией и production runbook. Полезен как пример инженерного оформления небольшого инструмента.
